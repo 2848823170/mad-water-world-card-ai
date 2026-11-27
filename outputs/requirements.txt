@@ -1,0 +1,6 @@
+numpy
+pillow
+rapidocr-onnxruntime
+opencv-python
+onnxruntime
+psutil

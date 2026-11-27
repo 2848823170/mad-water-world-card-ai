@@ -1,0 +1,26 @@
+{
+  "version": "rotating_fish_bank_v1",
+  "source_count": 10,
+  "source_files": [
+    "codex-clipboard-5e0221e2-2197-4028-a8ae-09c1ec73c8dc.png",
+    "codex-clipboard-0333ae2f-3712-4d71-806e-07b45d43c13d.png",
+    "codex-clipboard-05d1e7cc-1b97-4f70-a042-26852b075da8.png",
+    "codex-clipboard-0f3dbfc3-77d5-4682-96d1-cf28910a49b2.png",
+    "codex-clipboard-79aa9a4f-946d-41bb-bca6-a3d7808e0a0a.png",
+    "codex-clipboard-6a3a0541-002a-4f85-97dc-9a64f47bec48.png",
+    "codex-clipboard-7f413582-e215-4e4e-8a4c-370e9551b8fd.png",
+    "codex-clipboard-d2a4959a-80fd-4cd5-a896-729e3f1d8aa1.png",
+    "codex-clipboard-0fb596e9-242a-4300-874a-fc85e66290b5.png",
+    "codex-clipboard-c2330e78-7f69-4e09-89ec-06a67a1ee1af.png"
+  ],
+  "roi": [
+    250,
+    540,
+    470,
+    750
+  ],
+  "template_size": 96,
+  "source_crop_size": 150,
+  "match_mse_threshold": 0.16,
+  "temporal_votes": "2 of 4 frames"
+}

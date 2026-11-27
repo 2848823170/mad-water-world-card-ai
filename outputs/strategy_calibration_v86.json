@@ -1,0 +1,39 @@
+{
+  "version": "v8.6_final_turn_calibration_20260824",
+  "sample_games": 100,
+  "features": [
+    "intercept",
+    "predicted_wins",
+    "predicted_weakest_margin",
+    "predicted_second_margin",
+    "visible_opponent_power",
+    "visible_opponent_count",
+    "energy"
+  ],
+  "mean": [
+    2.53,
+    -1.25,
+    6.25,
+    13.85,
+    3.3,
+    4.3
+  ],
+  "scale": [
+    1.0,
+    5.652211956393709,
+    3.3026504507743475,
+    5.33549435385326,
+    1.0,
+    1.2688577540449522
+  ],
+  "weights": [
+    0.518625643063881,
+    0.08929785788771584,
+    0.2466725059086631,
+    0.4862893942044505,
+    -0.21188651635281205,
+    -0.11164048793074471,
+    -0.6713440830534262
+  ],
+  "regularization": 2.0
+}
